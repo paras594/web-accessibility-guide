@@ -1,0 +1,223 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* Visible focus styles */
+:focus-visible {
+  outline: 3px solid #005fcc;
+  outline-offset: 3px;
+}
+
+.menu {
+  margin-bottom: 20px;
+}
+
+.menu button {
+  margin-right: 10px;
+}
+
+/* Modal styles */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  max-width: 400px;
+  margin: 100px auto;
+  border-radius: 6px;
+}
+
+.modal.open {
+  display: block;
+}
+
+/* Dropdown menu styles - absolutely positioned */
+.dropdown {
+  position: relative;
+  display: inline-block;
+  margin: 20px 0;
+}
+
+.dropdown-button {
+  padding: 10px 20px;
+  background: #005fcc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.dropdown-button:hover,
+.dropdown-button:focus {
+  background: #004499;
+}
+
+.dropdown-button[aria-expanded="true"] {
+  background: #004499;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 4px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  list-style: none;
+  padding: 4px 0;
+  margin: 4px 0 0 0;
+}
+
+.dropdown-menu.open {
+  display: block;
+}
+
+.dropdown-menu li {
+  margin: 0;
+}
+
+.dropdown-menu a,
+.dropdown-menu button {
+  display: block;
+  padding: 10px 16px;
+  text-align: left;
+  background: none;
+  border: none;
+  color: #333;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu a:focus,
+.dropdown-menu button:hover,
+.dropdown-menu button:focus {
+  background: #f0f0f0;
+}
+
+/* Tooltip styles - absolutely positioned */
+.tooltip-container {
+  position: relative;
+  display: inline-block;
+  margin: 20px 0;
+}
+
+.tooltip-trigger {
+  padding: 10px 20px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.tooltip {
+  display: none;
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  background: #333;
+  color: white;
+  border-radius: 4px;
+  white-space: nowrap;
+  z-index: 1000;
+  font-size: 14px;
+}
+
+.tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: #333;
+}
+
+.tooltip.show {
+  display: block;
+}
+
+/* Popover styles - absolutely positioned */
+.popover-container {
+  position: relative;
+  display: inline-block;
+  margin: 20px 0;
+}
+
+.popover-trigger {
+  padding: 10px 20px;
+  background: #ff6b35;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.popover {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 16px;
+  min-width: 250px;
+  z-index: 1000;
+}
+
+.popover.show {
+  display: block;
+}
+
+.popover-header {
+  font-weight: bold;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.popover-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px 8px;
+  line-height: 1;
+}
+
+.popover-close:hover,
+.popover-close:focus {
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+
+/* Section separator */
+.section {
+  margin: 40px 0;
+  padding: 20px 0 200px;
+  border-top: 2px solid #eee;
+}
+
+.section h2 {
+  margin-top: 0;
+}

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Keyboard Accessibility</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Web Accessibility - Keyboard Accessibility</h1>
+      <p>Navigate this page using only your keyboard.</p>
+
+      <!-- Navigation -->
+      <nav class="menu" aria-label="Main menu">
+        <button id="firstFocus">Home</button>
+        <button>About</button>
+        <button>Contact</button>
+      </nav>
+
+      <!-- Link -->
+      <p>
+        <a href="#">This is a focusable link</a>
+      </p>
+
+      <!-- Form -->
+      <form>
+        <fieldset>
+          <legend>Sign Up</legend>
+
+          <label>
+            Name:
+            <input type="text" />
+          </label>
+          <br /><br />
+
+          <label>
+            Email:
+            <input type="email" />
+          </label>
+          <br /><br />
+
+          <button type="submit">Submit</button>
+        </fieldset>
+      </form>
+
+      <br />
+
+      <!-- Modal trigger -->
+      <button id="openModal">Open Modal</button>
+
+      <!-- Section: Absolutely Positioned Elements -->
+      <section class="section" aria-labelledby="absolute-heading">
+        <h2 id="absolute-heading">
+          Absolutely Positioned Elements & Keyboard Accessibility
+        </h2>
+        <p>
+          These examples demonstrate how to handle keyboard accessibility for
+          absolutely positioned elements like dropdowns, tooltips, and popovers.
+        </p>
+
+        <!-- Dropdown Menu Example -->
+        <div class="dropdown">
+          <button
+            class="dropdown-button"
+            id="dropdownButton"
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-controls="dropdownMenu"
+          >
+            Select Option ▼
+          </button>
+          <ul
+            class="dropdown-menu"
+            id="dropdownMenu"
+            role="menu"
+            aria-labelledby="dropdownButton"
+          >
+            <li role="none">
+              <a href="#" role="menuitem" tabindex="-1">Option 1</a>
+            </li>
+            <li role="none">
+              <a href="#" role="menuitem" tabindex="-1">Option 2</a>
+            </li>
+            <li role="none">
+              <a href="#" role="menuitem" tabindex="-1">Option 3</a>
+            </li>
+            <li role="none">
+              <button role="menuitem" tabindex="-1">Option 4 (Action)</button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tooltip Example -->
+        <div class="tooltip-container">
+          <button
+            class="tooltip-trigger"
+            id="tooltipTrigger"
+            aria-describedby="tooltip"
+            aria-expanded="false"
+          >
+            Hover or Focus for Tooltip
+          </button>
+          <div class="tooltip" id="tooltip" role="tooltip" aria-hidden="true">
+            This is a keyboard-accessible tooltip
+          </div>
+        </div>
+
+        <!-- Popover Example -->
+        <div class="popover-container">
+          <button
+            class="popover-trigger"
+            id="popoverTrigger"
+            aria-expanded="false"
+            aria-controls="popover"
+            aria-haspopup="true"
+          >
+            Open Popover
+          </button>
+          <div
+            class="popover"
+            id="popover"
+            role="dialog"
+            aria-labelledby="popoverTitle"
+            aria-hidden="true"
+          >
+            <button
+              class="popover-close"
+              id="popoverClose"
+              aria-label="Close popover"
+            >
+              ×
+            </button>
+            <div class="popover-header" id="popoverTitle">Popover Title</div>
+            <p>
+              This popover is absolutely positioned and fully keyboard
+              accessible. Press Escape to close or Tab to navigate.
+            </p>
+            <button>Action Button</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Modal -->
+      <div
+        class="modal"
+        id="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <div class="modal-content">
+          <h2 id="modalTitle">Modal Window</h2>
+          <p>This modal traps keyboard focus.</p>
+
+          <button id="closeModal">Close</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
