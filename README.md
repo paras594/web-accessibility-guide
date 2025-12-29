@@ -1,5 +1,7 @@
 # Web Accessibility Guide
 
+![Web Accessibility](./banner.png)
+
 A reference guide to web accessibility best practices and implementation.
 
 Refer the repo code for the keyboard accessibility examples.
